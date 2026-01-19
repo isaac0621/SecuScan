@@ -1,0 +1,22 @@
+{
+  "name": "secuscan-dashboard",
+  "version": "1.0.0",
+  "description": "Security Log Visualization Dashboard - Monitor intrusion attempts and security threats",
+  "private": true,
+  "scripts": {
+    "client": "cd client && npm run dev",
+    "server": "cd server && python main.py",
+    "start": "concurrently \"npm run server\" \"npm run client\" --names \"BACKEND,FRONTEND\" --prefix-colors \"yellow,cyan\"",
+    "install-all": "npm install && cd client && npm install && cd ../server && pip install -r requirements.txt"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "keywords": [
+    "security",
+    "logging",
+    "dashboard",
+    "cybersecurity",
+    "intrusion-detection"
+  ]
+}
